@@ -143,7 +143,7 @@ jupyter notebook notebooks/momentum_strategy_pipeline.ipynb
 
 **Harshit Pandey**  
 IIT Kanpur , CHE
-[LinkedIn](www.linkedin.com/in/harshitpandeyiitk) | [GitHub](https://github.com/harshitpandey-7)
+[GitHub](https://github.com/harshitpandey-7)
 
 ---
 
